@@ -1,0 +1,8 @@
+# Painel administrativo: sem listagem de pasta e sem acesso direto aos arquivos de apoio
+Options -Indexes
+<FilesMatch "^_">
+  Require all denied
+</FilesMatch>
+<IfModule mod_headers.c>
+  Header set X-Robots-Tag "noindex, nofollow"
+</IfModule>

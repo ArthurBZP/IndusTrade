@@ -1,0 +1,12 @@
+# Endereços "limpos" usados nos links antigos do rodapé (/sobre, /ajuda...).
+# Só funciona se o site estiver na raiz do domínio; os links do rodapé já apontam
+# direto para os .php (via js/extras.js), então este arquivo é apenas um reforço.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^sobre/?$         institucional/sobre.php         [L]
+  RewriteRule ^ajuda/?$         institucional/ajuda.php         [L]
+  RewriteRule ^frete/?$         institucional/frete.php         [L]
+  RewriteRule ^termos/?$        institucional/termos.php        [L]
+  RewriteRule ^privacidade/?$   institucional/privacidade.php   [L]
+  RewriteRule ^regras-troca/?$  institucional/regras-troca.php  [L]
+</IfModule>
